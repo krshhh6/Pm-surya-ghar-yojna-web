@@ -584,7 +584,7 @@ export default function App() {
                 title="View Verified Developer Credentials"
                 id="view-developer-credits"
               >
-                Designed & Developed by Krishna Kant
+                Designed & Developed by Krishna Kant & Abhishek Kishore
               </button>
             </div>
           </div>

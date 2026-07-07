@@ -69,7 +69,7 @@ export default function DeveloperProfileModal({ isOpen, onClose }: DeveloperProf
                   </div>
                 </div>
                 <div className="space-y-1">
-                  <h4 className="text-lg font-extrabold text-white leading-none tracking-tight">Krishna Kant</h4>
+                  <h4 className="text-lg font-extrabold text-white leading-none tracking-tight">Krishna Kant & Abhishek Kishore</h4>
                   <span className="font-mono text-[10px] text-emerald-400 font-bold bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-400/25 inline-block">
                     UID: 25LBCS1292
                   </span>
