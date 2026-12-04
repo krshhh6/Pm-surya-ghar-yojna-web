@@ -23,7 +23,7 @@ export default function App() {
 
   const PRIMARY_PHONE = "9386945647";
   const SECONDARY_PHONES = ["9304941212", "9534331212", "9334030230"];
-  const WHATSAPP_URL = `https://wa.me/919386945647?text=Hi%20Ahaquatic!%20I%20am%20interested%20in%20your%20solar%20panel%20rooftop%20schemes%20under%20the%20PM%20Surya%20Ghar%20government%20subsidy.%20Could%20you%20please%20share%20pricing%20details?`;
+  const WHATSAPP_URL = `https://wa.me/919386945647?text=Hi%20Nahaquatic!%20I%20am%20interested%20in%20your%20solar%20panel%20rooftop%20schemes%20under%20the%20PM%20Surya%20Ghar%20government%20subsidy.%20Could%20you%20please%20share%20pricing%20details?`;
 
   const handleStartChat = () => {
     // Open the calculator proposal directly as our custom chat replacement
@@ -247,7 +247,7 @@ export default function App() {
                 {/* Re-located description and map coordinates link right below the Explore Brands CTA action row */}
                 <FadeIn delay={1300} duration={1000} className="w-full mt-6">
                   <p className="text-sm sm:text-base text-gray-300 leading-relaxed font-normal border-l-2 border-emerald-500/40 pl-3.5">
-                    Get up to <b>300 units of free electricity</b> per month! Government solar subsidy scheme to provide free electricity. Managed officially by <b>Ahaquatic Solar</b> in Patna. Install premium tier-1 systems with 25 years warranty.
+                    Get up to <b>300 units of free electricity</b> per month! Government solar subsidy scheme to provide free electricity. Managed officially by <b>Nahaquatic Solar</b> in Patna. Install premium tier-1 systems with 25 years warranty.
                   </p>
                   
                   <a 
@@ -272,7 +272,7 @@ export default function App() {
                       <div className="absolute top-0 right-0 w-3 h-3 bg-emerald-400 rounded-full animate-ping m-3" />
                       <p className="text-[9px] uppercase font-mono tracking-widest text-[#FFE63B] font-extrabold mb-0.5">UTILITY CONTRACTOR</p>
                       <p className="text-sm font-extrabold tracking-wide text-white mb-2">
-                        Ahaquatic Solar
+                        Nahaquatic Solar
                       </p>
                       
                       {/* Integrated shop directions link directly on the partner badge */}
@@ -423,7 +423,7 @@ export default function App() {
                       <Award className="w-5 h-5" />
                     </div>
                     <div>
-                      <h4 className="font-display font-bold text-lg text-white">Ahaquatic Guarantee</h4>
+                      <h4 className="font-display font-bold text-lg text-white">Nahaquatic Guarantee</h4>
                       <p className="font-mono text-[9px] text-emerald-400 uppercase tracking-wider mt-0.5">SECURE PATNA DEALERSHIP</p>
                     </div>
                     <div className="space-y-2">
@@ -520,7 +520,7 @@ export default function App() {
                 <span className="font-mono text-xs text-emerald-400 uppercase tracking-widest font-black">VERIFIED ROOFTOP PORTFOLIO (सफल सोलर प्रोजेक्ट्स)</span>
                 <h2 className="text-3xl md:text-4xl font-display font-extrabold tracking-tight">Real Bill Reductions & Case Studies in Bihar</h2>
                 <p className="text-xs text-white/50 max-w-xl">
-                  See detailed before vs. after electricity bill savings, net metering exports, and system capacities installed in Patna neighborhoods by Ahaquatic Solar.
+                  See detailed before vs. after electricity bill savings, net metering exports, and system capacities installed in Patna neighborhoods by Nahaquatic Solar.
                 </p>
               </div>
             </ScrollReveal>
@@ -539,7 +539,7 @@ export default function App() {
             
             <div className="space-y-2">
               <div className="flex items-center gap-3">
-                <p className="font-display font-black text-white text-sm tracking-widest uppercase">AHAQUATIC SOLAR</p>
+                <p className="font-display font-black text-white text-sm tracking-widest uppercase">NAHAQUATIC SOLAR</p>
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
               </div>
               <p className="text-[10px] text-white/40 leading-relaxed font-sans">
@@ -575,7 +575,7 @@ export default function App() {
           
           <div className="max-w-7xl mx-auto md:pr-80 lg:pr-96 pt-6 mt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] text-white/40">
             <span className="text-center sm:text-left leading-relaxed">
-              Approved Govt. of India • Ministry of New and Renewable Energy (MNRE) Dealer ID • Ahaquatic Solar © 2026
+              Approved Govt. of India • Ministry of New and Renewable Energy (MNRE) Dealer ID • Nahaquatic Solar © 2026
             </span>
             <div className="bg-emerald-500/5 border border-emerald-500/15 rounded-full px-4 py-1.5 flex items-center justify-center shrink-0">
               <button 
